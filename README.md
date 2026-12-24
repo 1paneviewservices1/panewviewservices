@@ -1,11 +1,11 @@
-
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Window Company | Windows, installed right</title>
+<title>Pane View Windows| Windows, installed right</title>
 <meta name="description" content="Window replacement, installation and repair. Request a work order online.">
 <!-- Link preview on Facebook and other apps. Use a full https:// image address once the site is live. -->
-<meta property="og:title" content="Your Window Company">
+<meta property="og:title" content="Pane View Windows">
 <meta property="og:description" content="Window replacement, installation and repair.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://example.com/share-image.jpg">
