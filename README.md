@@ -1,8 +1,9 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pane View Windows| Windows, installed right</title>
+<title>Pane View Windows | Windows, installed right</title>
 <meta name="description" content="Window replacement, installation and repair. Request a work order online.">
 <!-- Link preview on Facebook and other apps. Use a full https:// image address once the site is live. -->
 <meta property="og:title" content="Pane View Windows">
@@ -76,9 +77,26 @@ footer{padding:56px 0;font-size:.95rem}
 footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
 footer a{margin-right:16px}
 [hidden]{display:none!important}
-.page{scroll-margin-top:200px}
+.page{scroll-margin-top:68px}
+.intro{min-height:calc(100vh - 69px);min-height:calc(100svh - 69px);display:flex;align-items:center}
+.intro>.wrap{width:100%}
+h2.big{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:800;margin:0}
+#thumbs{display:flex;gap:10px;flex-wrap:wrap}
+#thumbs:empty{display:none}
+#thumbs img{width:88px;height:88px;object-fit:cover;border:1px solid var(--line)}
+#progress{position:absolute;left:0;bottom:-1px;width:100%;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left}
+nav a{transition:border-color .3s}
+.btn{transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.post{transition:transform .35s,box-shadow .35s}
+.post:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(17,24,32,.12)}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 @media(max-width:800px){
+ .page{scroll-margin-top:106px}
+ .intro{min-height:0}
  section{padding:56px 0}
  .split,.grid,.posts{grid-template-columns:1fr}
  .split{gap:40px}
@@ -89,11 +107,12 @@ footer a{margin-right:16px}
 <body>
 
 <header>
+ <div id="progress"></div>
  <div class="wrap">
-  <a class="logo" href="#home" data-c="name">Your Window Company</a>
+  <a class="logo" href="#about" data-c="name">Pane View Windows</a>
   <nav aria-label="Main">
-   <a href="#home">Home</a>
    <a href="#about">About Us</a>
+   <a href="#services">Services</a>
    <a href="#social">Social</a>
    <a href="#work-order">Work Order</a>
   </nav>
@@ -102,17 +121,45 @@ footer a{margin-right:16px}
 
 <main>
 
+<!-- ============ ABOUT US ============ -->
+<div class="page" id="about">
+ <section class="intro">
+  <div class="wrap split">
+   <div>
+    <p class="kicker">About us</p>
+    <h1>Local people. Careful work.</h1>
+    <p class="lead"><span data-c="name">Pane View Windows</span> was founded in [year] by [founder name] to give <span data-c="area">Your City</span> homeowners a straightforward way to get windows replaced and repaired.</p>
+    <p style="margin-top:18px">[Two or three sentences of your story: why you started, who is on the crew, and the kind of jobs you take on most.]</p>
+   </div>
+   <div class="photo">Team or job-site photo<br>(replace this box)</div>
+  </div>
+ </section>
+
+ <section class="soft">
+  <div class="wrap">
+   <p class="kicker">How we work</p>
+   <h2>What you can expect</h2>
+   <div class="grid">
+    <div class="cell"><h3>A clear quote</h3><p>Scope and price in writing before work begins.</p></div>
+    <div class="cell"><h3>A tidy site</h3><p>Floors covered, debris hauled away, glass cleaned.</p></div>
+    <div class="cell"><h3>Follow-through</h3><p>[Describe your warranty and what happens if something is not right.]</p></div>
+   </div>
+   <p style="margin-top:32px"><strong>License and insurance:</strong> [license number and coverage details]</p>
+  </div>
+ </section>
+</div>
+
 <!-- ============ HOME ============ -->
-<div class="page" id="home">
+<div class="page" id="services">
  <section>
   <div class="wrap split">
    <div>
     <p class="kicker">Windows · <span data-c="area">Your City</span></p>
-    <h1>See the difference.</h1>
+    <h2 class="big">See the difference.</h2>
     <p class="lead" style="margin-top:20px">Replacement, installation and repair, done cleanly and explained plainly.</p>
     <div class="actions">
      <a class="btn" href="#work-order">Request work</a>
-     <a class="btn alt" href="#about">About us</a>
+     <a class="btn alt" href="#social">See our work</a>
     </div>
    </div>
    <div class="window" role="img" aria-label="Illustration of a four-pane window"><i></i><i></i><i></i><i></i></div>
@@ -136,34 +183,6 @@ footer a{margin-right:16px}
    <h2>Drafty, foggy or broken?</h2>
    <p class="lead">Tell us what is going on and we will follow up to schedule a visit.</p>
    <div class="actions"><a class="btn" href="#work-order">Start a work order</a></div>
-  </div>
- </section>
-</div>
-
-<!-- ============ ABOUT US ============ -->
-<div class="page" id="about">
- <section>
-  <div class="wrap split">
-   <div>
-    <p class="kicker">About us</p>
-    <h2>Local people. Careful work.</h2>
-    <p class="lead"><span data-c="name">Your Window Company</span> was founded in [year] by [founder name] to give <span data-c="area">Your City</span> homeowners a straightforward way to get windows replaced and repaired.</p>
-    <p style="margin-top:18px">[Two or three sentences of your story: why you started, who is on the crew, and the kind of jobs you take on most.]</p>
-   </div>
-   <div class="photo">Team or job-site photo<br>(replace this box)</div>
-  </div>
- </section>
-
- <section class="soft">
-  <div class="wrap">
-   <p class="kicker">How we work</p>
-   <h2>What you can expect</h2>
-   <div class="grid">
-    <div class="cell"><h3>A clear quote</h3><p>Scope and price in writing before work begins.</p></div>
-    <div class="cell"><h3>A tidy site</h3><p>Floors covered, debris hauled away, glass cleaned.</p></div>
-    <div class="cell"><h3>Follow-through</h3><p>[Describe your warranty and what happens if something is not right.]</p></div>
-   </div>
-   <p style="margin-top:32px"><strong>License and insurance:</strong> [license number and coverage details]</p>
   </div>
  </section>
 </div>
@@ -250,9 +269,10 @@ footer a{margin-right:16px}
     <label>Number of windows<input name="Windows" type="number" min="1" max="200"></label>
     <label>Preferred date<input name="Preferred date" type="date" id="date"></label>
     <label>Urgency<select name="Urgency"><option>Flexible</option><option>Within 2 weeks</option><option>Urgent: broken or unsecured</option></select></label>
+    <label class="full">Window dimensions (width × height, in inches)<textarea name="Window dimensions" rows="3" placeholder="Example: Kitchen 36 × 48, Bedroom 30 × 60. Estimates are fine."></textarea></label>
     <label class="full">Describe the problem or project<textarea name="Details" rows="5"></textarea></label>
-    <!-- Photo upload appears only when a form service is set in SETTINGS -->
-    <label class="full" id="photos" hidden>Photos<input type="file" name="Photos" accept="image/*" multiple></label>
+    <label class="full">Pictures of your windows<input type="file" id="photos" name="Photos" accept="image/*" multiple></label>
+    <div class="full" id="thumbs" aria-live="polite"></div>
     <div class="full"><button class="btn" type="submit">Submit work order</button></div>
    </form>
    <div id="result" role="status" hidden></div>
@@ -265,7 +285,7 @@ footer a{margin-right:16px}
 <footer>
  <div class="wrap">
   <div>
-   <strong data-c="name">Your Window Company</strong><br>
+   <strong data-c="name">Pane View Windows</strong><br>
    Serving <span data-c="area">Your City</span>
   </div>
   <div>
@@ -282,7 +302,7 @@ footer a{margin-right:16px}
 <script>
 /* ========= SETTINGS: edit these ========= */
 const SETTINGS = {
-  name: "Your Window Company",
+  name: "Pane View Windows",
   area: "Your City",
   phone: "(000) 000-0000",
   email: "hello@example.com",
@@ -301,16 +321,36 @@ $$("[data-c]").forEach(el => el.textContent = SETTINGS[el.dataset.c]);
 $$("[data-link]").forEach(a => a.href = SETTINGS[a.dataset.link]);
 document.title = SETTINGS.name + " | Windows, installed right";
 
-/* Page switching */
-function route(){
-  let id = location.hash.slice(1);
-  if (!document.querySelector('.page[id="' + CSS.escape(id) + '"]')) id = "home";
-  $$(".page").forEach(p => p.hidden = p.id !== id);
-  $$("nav a").forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
-  window.scrollTo({top:0, behavior:"instant"});
-  if (id === "studio") draw();
+/* Highlight the menu link for the section on screen, and show scroll progress */
+const links = [...$$("nav a")];
+function onScroll(){
+  const mark = innerHeight * .35;
+  const max = document.documentElement.scrollHeight - innerHeight;
+  let current = links[0];
+  links.forEach(a => { if ($(a.hash).getBoundingClientRect().top <= mark) current = a; });
+  if (max - scrollY < 4) current = links.at(-1);
+  links.forEach(a => a === current ? a.setAttribute("aria-current","true") : a.removeAttribute("aria-current"));
+  $("#progress").style.transform = "scaleX(" + (max > 0 ? scrollY / max : 0) + ")";
 }
-addEventListener("hashchange", route);
+addEventListener("scroll", onScroll, {passive:true});
+addEventListener("resize", onScroll);
+
+/* Fade and slide content in as it scrolls into view */
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), {threshold:.12});
+  $$("section .split > *, section .wrap:not(.split) > :not(.grid):not(.posts):not(#result), .cell, .post").forEach(el => {
+    el.classList.add("reveal");
+    el.style.transitionDelay = ([...el.parentNode.children].indexOf(el) % 3) * 110 + "ms";
+    el.addEventListener("transitionend", function done(ev){
+      if (ev.target !== el || ev.propertyName !== "opacity") return;
+      el.classList.remove("reveal","in"); el.style.transitionDelay = "";
+      el.removeEventListener("transitionend", done);
+    });
+    io.observe(el);
+  });
+}
 
 /* Copy and share */
 async function copy(text, button){
@@ -330,7 +370,16 @@ $("#share").onclick = async e => {
 const form = $("#order"), result = $("#result");
 const now = new Date();
 $("#date").min = new Date(now - now.getTimezoneOffset()*60000).toISOString().slice(0,10);
-if (SETTINGS.formEndpoint) { $("#photos").hidden = false; form.enctype = "multipart/form-data"; }
+const photos = $("#photos"), thumbs = $("#thumbs");
+function preview(){
+  thumbs.querySelectorAll("img").forEach(i => URL.revokeObjectURL(i.src));
+  thumbs.replaceChildren(...[...photos.files].map(f => {
+    const img = document.createElement("img");
+    img.src = URL.createObjectURL(f); img.alt = f.name;
+    return img;
+  }));
+}
+photos.onchange = preview;
 
 function show(message, order){
   result.replaceChildren();
@@ -345,6 +394,20 @@ function show(message, order){
     c.type = "button"; c.className = "btn alt"; c.textContent = "Copy order";
     c.style.marginLeft = "8px"; c.onclick = () => copy(order, c);
     result.append(pre, send, c);
+    const files = [...photos.files];
+    if (files.length) {
+      const note = document.createElement("p");
+      note.style.marginTop = "14px";
+      note.textContent = "Pictures are not added to the email automatically. Attach " + files.length + " picture(s) before you send it to " + SETTINGS.email + ".";
+      result.append(note);
+      if (navigator.canShare && navigator.canShare({files})) {
+        const sh = document.createElement("button");
+        sh.type = "button"; sh.className = "btn alt"; sh.textContent = "Share order with pictures";
+        sh.style.marginTop = "12px";
+        sh.onclick = () => navigator.share({files, title:"Work order request", text:"Send to " + SETTINGS.email + "\n\n" + order}).catch(() => {});
+        result.append(sh);
+      }
+    }
   }
   result.hidden = false;
   result.scrollIntoView({block:"nearest"});
@@ -361,6 +424,7 @@ form.onsubmit = async e => {
     const res = await fetch(SETTINGS.formEndpoint, {method:"POST", body:data, headers:{Accept:"application/json"}});
     if (!res.ok) throw new Error();
     form.reset();
+    preview();
     show("Thank you. Your work order was sent.");
   } catch {
     show("That did not send. Please email your order instead.", order);
@@ -427,7 +491,8 @@ $("#s-download").onclick = () => canvas.toBlob(blob => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });
 
-route();
+draw();
+onScroll();
 </script>
 </body>
 </html>
